@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.DS_Store
+data/
+tok/
+figures/
+features/*.npy
+!features/*_graph.npy
+!features/*_colour.npy
+features/*.pkl
+features/*_part*.jsonl
+features/*_part*.err
+features/*.log
